@@ -1,0 +1,21 @@
+import { chromium } from '@playwright/test';
+import fs from 'node:fs';
+
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+fs.mkdirSync('screenshots', { recursive: true });
+await page.goto('http://localhost:5173');
+await page.waitForTimeout(1600);
+await page.screenshot({ path: 'screenshots/desktop.png' });
+await page.locator('#work').scrollIntoViewIfNeeded();
+await page.waitForTimeout(1000);
+await page.screenshot({ path: 'screenshots/projects.png' });
+await page.getByRole('button', { name: 'Open navigation menu' }).click();
+await page.waitForTimeout(500);
+await page.screenshot({ path: 'screenshots/menu.png' });
+await page.setViewportSize({ width: 390, height: 844 });
+await page.goto('http://localhost:5173');
+await page.waitForTimeout(1200);
+await page.screenshot({ path: 'screenshots/mobile.png', fullPage: false });
+await browser.close();
+console.log('Saved desktop, mobile, projects and menu screenshots.');

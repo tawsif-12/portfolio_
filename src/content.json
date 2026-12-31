@@ -1,0 +1,364 @@
+{
+  "about": "Computer Science & Engineering undergraduate at AUST with a strong interest in Artificial Intelligence, Machine Learning, and Data Analytics. I build data-driven dashboards, healthcare-focused ML models, and full-stack web applications. I am also Assistant Head of Operations at the AUST Programming and Informatics Club, Team Lead of Team Broilers, and a first-time research author with a paper accepted at IEEE BECITHCON 2026.",
+  "projects": [
+    {
+      "id": 1,
+      "title": "13th National Election Overview",
+      "description": "Interactive Power BI dashboard analyzing Bangladesh's 13th National Election using dummy data, focused on KPI creation, DAX measures, and visual storytelling.",
+      "category": "AI & Data Science",
+      "year": "2026",
+      "about": "Developed an interactive Power BI dashboard to analyze Bangladesh's 13th National Election data. This project demonstrates advanced data analytics skills through comprehensive KPI creation, sophisticated DAX measures, and compelling visual storytelling. The dashboard provides insights into voting patterns, constituency analysis, and election trends through dynamic visualizations and interactive filters. Features include custom DAX calculations for vote share analysis, turnout metrics, and comparative regional performance indicators.",
+      "tags": [
+        "Power BI",
+        "Data Analytics",
+        "DAX",
+        "KPI"
+      ],
+      "stack": [
+        "Power BI",
+        "DAX",
+        "Data Visualization",
+        "KPI Analytics",
+        "Dashboard Design"
+      ],
+      "code": "https://github.com/tawsif-12/Bangladesh-s-13th-National-Election-Power-BI-Dashboard.git",
+      "live": "",
+      "images": [
+        "Election.jpeg",
+        "Election2.jpeg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Mobile Sales Analysis",
+      "description": "This is my first Power BI project where I explored data visualization, data modeling, and interactive dashboard design using a dummy mobile sales dataset created for learning and practice purposes.",
+      "category": "AI & Data Science",
+      "year": "2026",
+      "about": "Created my first comprehensive Power BI dashboard focused on mobile sales analytics. This project served as a foundational learning experience in Power BI, where I explored essential concepts including data visualization techniques, data modeling principles, and interactive dashboard design. Using a dummy mobile sales dataset, I developed skills in creating meaningful visualizations, implementing filters and slicers for interactive analysis, and building a user-friendly dashboard interface. The project demonstrates sales trends, product performance analysis, and customer insights through various chart types and visual elements.",
+      "tags": [
+        "Power BI",
+        "Data Visualization",
+        "Data Modeling",
+        "Dashboard Design"
+      ],
+      "stack": [
+        "Power BI",
+        "Data Modeling",
+        "Data Visualization",
+        "Interactive Dashboards"
+      ],
+      "code": "https://github.com/tawsif-12/powerbi-mobile-sales-dashboard.git",
+      "live": "",
+      "images": [
+        "mobile-sales.png"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Educa — E-Learning Platform",
+      "description": "A comprehensive full-stack e-learning platform with course management, user authentication, community features, and admin dashboard for educational content delivery.",
+      "category": "Full Stack",
+      "year": "2025",
+      "about": "Developed EduHelp, a feature-rich e-learning platform built with the MERN stack (MongoDB, Express, React, Node.js). The platform provides a complete learning management system with user authentication, course catalog with category filtering, lecture management, student dashboard, teacher portal, and admin panel for content moderation. Features include JWT-based authentication, protected routes, community discussion forums, success stories section, course enrollment system, and progress tracking. The application demonstrates full-stack development skills with RESTful API design, database modeling, state management, and responsive UI design using React and modern CSS.",
+      "tags": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "Full Stack"
+      ],
+      "stack": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT Authentication",
+        "REST API",
+        "Tailwind CSS"
+      ],
+      "code": "https://github.com/tawsif-12/Eduhelp.git",
+      "live": "",
+      "images": [
+        "educa.png"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Travello — Travel Management App",
+      "description": "A beautiful cross-platform mobile travel application built with Flutter, featuring destination exploration, trip planning, and seamless booking experience with stunning UI/UX design.",
+      "category": "Mobile Development",
+      "year": "2025",
+      "about": "Developed Travello, a feature-rich cross-platform mobile application using Flutter and Dart for iOS and Android platforms. The app provides travelers with an intuitive interface to discover destinations, plan their trips, and manage bookings on the go. Features include stunning destination galleries with smooth animations, search and filter functionality, interactive maps integration, user authentication, booking management system, and personalized travel recommendations. The application demonstrates advanced Flutter development skills including custom widgets, state management, responsive layouts for different screen sizes, beautiful Material Design and Cupertino widgets, smooth navigation transitions, and optimized performance. Implemented features like offline caching, push notifications, and seamless API integration for real-time data updates.",
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Mobile Development",
+        "Cross-Platform"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "REST API",
+        "Material Design",
+        "State Management"
+      ],
+      "code": "https://github.com/tawsif-12/travel.git",
+      "live": "",
+      "images": [
+        "travello1.jpeg",
+        "travello2.jpeg",
+        "travello3.jpeg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "ঘুষপোকা (CorruptionWatch)",
+      "description": "A privacy-first corruption reporting platform with case tracking, interactive analytics dashboard, and PDF export. Showcased at Intra AUST Software Exhibition by team Broliers.",
+      "category": "Full Stack",
+      "year": "2025",
+      "about": "Proud to showcase ঘুষপোকা (CorruptionWatch) with my team Broliers at the Intra AUST Software Exhibition. We built a comprehensive platform where anyone can safely submit corruption reports, track their cases with a unique ID, and analyze trends through an interactive dashboard. The platform prioritizes user privacy and transparency, allowing users to monitor their submitted cases and view corruption trends across different sectors. With GSAP animations for smooth interactions, Locomotive Scroll for enhanced scrolling experience, and Chart.js for data visualization, we focused on making the experience smooth, transparent, and user-friendly. Users can even export case records as PDFs for documentation purposes. The project received inspiring feedback from judges who appreciated the privacy-first approach, the reassurance of the tracking system, and the clean, responsive UI. They also encouraged us to think bigger by adding multi-language support, real-time chat, NGO partnerships, and even blockchain and AI to strengthen security and detect fake reports. Developed in collaboration with my amazing teammates Syed Mohammed Sazid Ullah and Irfan Zahir.",
+      "tags": [
+        "GSAP",
+        "Chart.js",
+        "Locomotive Scroll",
+        "JavaScript",
+        "Web Development"
+      ],
+      "stack": [
+        "JavaScript",
+        "GSAP",
+        "Locomotive Scroll",
+        "Chart.js",
+        "HTML/CSS",
+        "PDF Export",
+        "Responsive Design"
+      ],
+      "code": "",
+      "live": "https://lnkd.in/e8xYT--T",
+      "images": [
+        "gush.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "FlameSeek",
+      "description": "An evidence-driven fire monitoring, verification, forecasting, and exposure platform built from NASA MODIS and VIIRS observations.",
+      "category": "AI & Data Science",
+      "year": "2026",
+      "about": "FlameSeek treats satellite detections as observations that need verification. It harmonizes multiple fire-satellite witnesses, separates observation from inference and external evidence, compares historical activity, and provides cautious 6–24 hour forecasts.",
+      "tags": ["Python", "NASA FIRMS", "Satellite Data", "Forecasting"],
+      "stack": ["Python", "MODIS", "VIIRS", "ERA5", "Data Visualization", "Forecasting"],
+      "code": "https://github.com/tawsif-12/FlameSeek",
+      "live": "",
+      "images": ["https://raw.githubusercontent.com/tawsif-12/FlameSeek/main/frontend/public/flameseek-earth-hero.jpg"]
+    },
+    {
+      "id": 7,
+      "title": "CampusOS",
+      "description": "A live campus data portal and tool-calling AI assistant sharing one role-aware API and database.",
+      "category": "Full Stack",
+      "year": "2026",
+      "about": "CampusOS combines a campus dashboard and an AI assistant over a shared Express and Prisma API with SQLite. Dashboard edits become immediately available to the assistant through role-filtered Gemini function tools, shared Zod contracts, and a Next.js interface.",
+      "tags": ["Next.js", "TypeScript", "Gemini", "Prisma"],
+      "stack": ["Next.js 15", "React 19", "Express 5", "Prisma", "SQLite", "Gemini API"],
+      "code": "https://github.com/tawsif-12/cse-carnival-8-aibuild-hackathon",
+      "live": "",
+      "images": ["https://raw.githubusercontent.com/tawsif-12/cse-carnival-8-aibuild-hackathon/main/apps/web/public/aust.jpeg"]
+    },
+    {
+      "id": 8,
+      "title": "TransferX",
+      "description": "A relational football transfer database covering players, clubs, agents, contracts, leagues, and transfer history.",
+      "category": "Full Stack",
+      "year": "2026",
+      "about": "TransferX models the connected world of professional football operations with normalized entities, integrity-focused relationships, transfer records, contract management, agent representation, and reporting workflows.",
+      "tags": ["SQL", "Database Design", "Football Analytics"],
+      "stack": ["Microsoft SQL Server", "ER Modeling", "Normalization", "SQL Queries", "Reporting"],
+      "code": "https://github.com/tawsif-12/TransferX",
+      "live": "",
+      "images": ["data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="]
+    },
+    {
+      "id": 9,
+      "title": "Guidia",
+      "description": "A calm digital companion that helps older adults learn, practise, and safely use everyday digital services.",
+      "category": "AI & Data Science",
+      "year": "2026",
+      "about": "Guidia combines social and digital literacy lessons, multilingual text and voice support, screen understanding, scam checking, safe practice apps, and trusted-person permissions. Its safety architecture keeps AI suggestions separate from deterministic decisions and never exposes secrets to AI, logs, or guardians.",
+      "tags": ["React", "AI Safety", "Accessibility", "Full Stack"],
+      "stack": ["React", "Vite", "Express", "Prisma", "SQLite", "Gemini", "FastAPI"],
+      "code": "https://github.com/tawsif-12/Guidia",
+      "live": "",
+      "images": ["https://raw.githubusercontent.com/tawsif-12/Guidia/main/title_banner/guidia_title_banner.png"]
+    }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "title": "AI and Machine Learning Certificate",
+      "issuer": "Professional Development",
+      "year": "2026",
+      "about": "Completed comprehensive training in Artificial Intelligence and Machine Learning, gaining hands-on experience with various AI technologies and methodologies.",
+      "skills": [
+        "Understanding of AI and ML algorithms and concepts",
+        "Practical application of AI techniques",
+        "Machine learning model development",
+        "AI-driven problem solving"
+      ],
+      "topics": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Deep Learning",
+        "Neural Networks",
+        "Python",
+        "AI Development"
+      ],
+      "image": "ai.png"
+    },
+    {
+      "id": 2,
+      "title": "Volunteer Certificate - SheSTEM x AUST Job Fair",
+      "issuer": "SheSTEM & AUST Programming and Informatics Club",
+      "year": "2025",
+      "about": "Volunteered at the SGS BD stall, assisted with coordination and interacted with participants.",
+      "skills": [
+        "Assisted with event coordination and participant engagement",
+        "Developed professional communication and networking skills",
+        "Gained experience in corporate event environments",
+        "Built rapport with industry professionals and career advisors"
+      ],
+      "topics": [
+        "Event Management",
+        "Communication Skills",
+        "Networking",
+        "Professional Development",
+        "Volunteer Work"
+      ],
+      "image": "jobfair.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Certificate of Appreciation - Head of Football",
+      "issuer": "AUST Sports Club",
+      "year": "2025",
+      "about": "Recognition for exceptional leadership and dedication as Head of Football at AUST Sports Club. This certificate reflects teamwork, dedication, and the vibrant sports culture built together at AUST.",
+      "skills": [
+        "Led and managed football team operations and strategy",
+        "Built strong team culture and fostered community engagement",
+        "Developed leadership and organizational skills",
+        "Coordinated team activities and inter-departmental competitions"
+      ],
+      "topics": [
+        "Leadership",
+        "Team Management",
+        "Sports Administration",
+        "Community Building",
+        "Strategic Planning"
+      ],
+      "image": "sports.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Pandas Course",
+      "issuer": "Kaggle",
+      "year": "2025",
+      "about": "Successfully completed Pandas course on Kaggle! It's been super helpful in understanding how to work with data using Python. Currently diving deeper into machine learning, and this is a solid step in the journey.",
+      "skills": [
+        "Data manipulation and transformation with Pandas",
+        "Working with DataFrames and Series",
+        "Data cleaning and preprocessing techniques",
+        "Exploratory data analysis using Python",
+        "Preparing data for machine learning applications"
+      ],
+      "topics": [
+        "Python",
+        "Pandas",
+        "Data Science",
+        "Data Analysis",
+        "Machine Learning",
+        "Data Manipulation"
+      ],
+      "image": "kaggle.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Certificate of Achievement - Regional High School ICT Quiz Contest 2016",
+      "issuer": "National High School Programming Contest - ICT Division",
+      "year": "2016",
+      "about": "I'm thrilled to share a milestone from my journey! Nine years ago, I was awarded the Certificate of Achievement as the winner of the Regional High School ICT Quiz Contest 2016, hosted by the National High School Programming Contest in Chittagong. This recognition from the ICT division marked the beginning of my deep passion for Computer Science and Engineering (CSE). Since then, my enthusiasm for technology and problem-solving has only grown stronger. Grateful for the foundation this experience laid and excited for what's ahead!",
+      "skills": [
+        "Demonstrated strong ICT knowledge and problem-solving skills",
+        "Won regional-level academic competition",
+        "Foundation in computer science concepts",
+        "Early passion for technology and innovation"
+      ],
+      "topics": [
+        "ICT",
+        "Quiz Competition",
+        "Problem Solving",
+        "Computer Science",
+        "Academic Achievement",
+        "Technology"
+      ],
+      "image": "cert.jpg"
+    }
+  ],
+  "activities": [
+    {
+      "title": "Associate Coordinator — Organizing",
+      "organization": "AUST Programming & Informatics Club",
+      "period": "2023 – Present",
+      "description": "Led organizing efforts and coordinated club activities to ensure smooth and efficient event execution.",
+      "highlights": [
+        "Planned and executed 10+ individual events, workshops, and competitions",
+        "Coordinated logistics, scheduling, and volunteer management for club programs",
+        "Maintained communication between organizers, club members, and faculty advisors"
+      ]
+    },
+    {
+      "title": "Event Organizer",
+      "organization": "AUST IUPC 2025",
+      "period": "2025",
+      "description": "Led end-to-end planning and execution of a university-wide competitive programming contest.",
+      "highlights": [
+        "Managed logistics for 200+ participants",
+        "Coordinated with sponsors and judges",
+        "Successfully executed all contest phases on schedule"
+      ]
+    },
+    {
+      "title": "Department Society Representative",
+      "organization": "AUST — CSE",
+      "period": "2024 - 2025",
+      "description": "Advocated for student interests and coordinated academic and cultural departmental events.",
+      "highlights": [
+        "Organized departmental seminars and guest lectures",
+        "Facilitated communication between students and faculty",
+        "Coordinated cultural and technical fest activities"
+      ]
+    },
+    {
+      "title": "Head of Football",
+      "organization": "AUST Sports Club",
+      "period": "2023 – Present",
+      "description": "Led football operations and team management at AUST Sports Club, building a vibrant sports culture through teamwork and dedication.",
+      "highlights": [
+        "Received Certificate of Appreciation for exceptional leadership",
+        "Led football team to university-wide championship",
+        "Managed team strategy, player coordination, and club operations"
+      ]
+    },
+    {
+      "title": "Volunteer",
+      "organization": "SheSTEM × AUST Programming & Informatics Club Job Fair",
+      "period": "2025",
+      "description": "Volunteered at the job fair organized by SheSTEM in collaboration with AUST Programming and Informatics Club, serving at the SGS BD stall.",
+      "highlights": [
+        "Assisted with coordination and interacted with participants throughout the event",
+        "Worked closely with the SGS team, gaining valuable professional rapport",
+        "Developed communication and organizational skills in a professional job fair environment"
+      ]
+    }
+  ]
+}

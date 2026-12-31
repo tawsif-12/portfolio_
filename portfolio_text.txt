@@ -1,0 +1,235 @@
+PORTFOLIO TEXT
+Source: https://portfolio-towsif.vercel.app/
+
+HOMEPAGE
+Brand: Portfolio | Towsif
+Navigation: Home | About | Skills | Activities | Projects | Achievements | Contact | Toggle theme
+
+Hi, I'm Md Towsif Bin Mannan
+Computer Science Student | AI, ML & Data Science Enthusiast
+CSE student passionate about AI, ML, and Data Science. I build data-driven applications, explore new technologies, and aim to create intelligent solutions with real-world impact.
+Buttons: View My Work | Get In Touch | Download Resume
+GitHub: https://github.com/tawsif-12
+LinkedIn: https://linkedin.com/in/md-towsif-bin-mannan-976a651bb/
+
+ABOUT ME
+Hello! I'm a Computer Science student driven by curiosity and a passion for AI, Machine Learning, and Data Science. I love working with data, discovering patterns, and turning ideas into real-world applications. From building Power BI dashboards to developing modern web apps, I enjoy every step of the problem-solving process. My goal is to become a skilled data and AI professional who builds intelligent systems that create real impact. I'm constantly learning new technologies, improving my development skills, and exploring how data can be used to make better decisions.
+
+EDUCATION
+Bachelor of Science in Computer Science & Engineering
+Ahsanullah University of Science & Technology
+2022 - Present
+Currently pursuing CSE degree with focus on Artificial Intelligence, Machine Learning, and Data Science. CGPA: 3.47/4.0. Active involvement in coding competitions and tech communities.
+
+Higher Secondary Certificate (HSC)
+Chattogram College
+2020 - 2022
+Completed HSC with GPA 5.00 with scholarship. Science group.
+
+Secondary School Certificate (SSC)
+Chittagong Govt High School
+2015 - 2020
+Completed SSC with GPA 5.00 with scholarship.
+
+SKILLS & EXPERTISE
+Technologies and tools I work with
+
+Programming Languages
+Python, JavaScript, TypeScript, C, C++, Java, Dart, PHP
+
+AI & Data Science
+Prompt Engineering, Data Analytics, Data-Driven Solutions, Machine Learning, Data Visualization, Power BI
+
+Databases
+Firebase, Firestore, MongoDB, MySQL, MSSQL
+
+Tools & Platforms
+Git, GitHub, GitHub Copilot, VS Code, Vercel, Netlify, Figma
+
+Frontend Development
+React, HTML5, CSS3, Tailwind CSS, Flutter
+
+ACTIVITIES & LEADERSHIP
+My involvement in leadership roles and extracurricular activities
+
+01. Associate Coordinator — Organizing
+AUST Programming & Informatics Club | 2023 – Present
+Led organizing efforts and coordinated club activities to ensure smooth and efficient event execution.
+- Planned and executed 10+ individual events, workshops, and competitions
+- Coordinated logistics, scheduling, and volunteer management for club programs
+- Maintained communication between organizers, club members, and faculty advisors
+
+02. Event Organizer
+AUST IUPC 2025 | 2025
+Led end-to-end planning and execution of a university-wide competitive programming contest.
+- Managed logistics for 200+ participants
+- Coordinated with sponsors and judges
+- Successfully executed all contest phases on schedule
+
+03. Department Society Representative
+AUST — CSE | 2024 - 2025
+Advocated for student interests and coordinated academic and cultural departmental events.
+- Organized departmental seminars and guest lectures
+- Facilitated communication between students and faculty
+- Coordinated cultural and technical fest activities
+
+04. Head of Football
+AUST Sports Club | 2023 – Present
+Led football operations and team management at AUST Sports Club, building a vibrant sports culture through teamwork and dedication.
+- Received Certificate of Appreciation for exceptional leadership
+- Led football team to university-wide championship
+- Managed team strategy, player coordination, and club operations
+
+05. Volunteer
+SheSTEM × AUST Programming & Informatics Club Job Fair | 2025
+Volunteered at the job fair organized by SheSTEM in collaboration with AUST Programming and Informatics Club, serving at the SGS BD stall.
+- Assisted with coordination and interacted with participants throughout the event
+- Worked closely with the SGS team, gaining valuable professional rapport
+- Developed communication and organizational skills in a professional job fair environment
+
+MY PROJECTS
+A collection of projects showcasing my skills and passion for development
+Filter by Category: All | AI & Data Science | Full Stack | Mobile Development
+
+1. BD Election Data Analytics Dashboard [Featured]
+Interactive Power BI dashboard analyzing Bangladesh's 13th National Election using dummy data, focused on KPI creation, DAX measures, and visual storytelling.
+Category: AI & Data Science | Year: 2024
+Homepage tags: Power BI, Data Analytics, DAX
+Details: https://portfolio-towsif.vercel.app/project/1
+Code: https://github.com/tawsif-12/Bangladesh-s-13th-National-Election-Power-BI-Dashboard.git
+About This Project
+Developed an interactive Power BI dashboard to analyze Bangladesh's 13th National Election data. This project demonstrates advanced data analytics skills through comprehensive KPI creation, sophisticated DAX measures, and compelling visual storytelling. The dashboard provides insights into voting patterns, constituency analysis, and election trends through dynamic visualizations and interactive filters. Features include custom DAX calculations for vote share analysis, turnout metrics, and comparative regional performance indicators.
+Tech Stack: Power BI, DAX, Data Visualization, KPI Analytics, Dashboard Design
+Tags: Power BI, Data Analytics, DAX, KPI
+
+2. Mobile Sales Data Analytics Dashboard
+This is my first Power BI project where I explored data visualization, data modeling, and interactive dashboard design using a dummy mobile sales dataset created for learning and practice purposes.
+Category: AI & Data Science | Year: 2024
+Homepage tags: Power BI, Data Visualization, Data Modeling
+Details: https://portfolio-towsif.vercel.app/project/2
+Code: https://github.com/tawsif-12/powerbi-mobile-sales-dashboard.git
+About This Project
+Created my first comprehensive Power BI dashboard focused on mobile sales analytics. This project served as a foundational learning experience in Power BI, where I explored essential concepts including data visualization techniques, data modeling principles, and interactive dashboard design. Using a dummy mobile sales dataset, I developed skills in creating meaningful visualizations, implementing filters and slicers for interactive analysis, and building a user-friendly dashboard interface. The project demonstrates sales trends, product performance analysis, and customer insights through various chart types and visual elements.
+Tech Stack: Power BI, Data Modeling, Data Visualization, Interactive Dashboards
+Tags: Power BI, Data Visualization, Data Modeling, Dashboard Design
+
+3. EduHelp - E-Learning Platform [Featured]
+A comprehensive full-stack e-learning platform with course management, user authentication, community features, and admin dashboard for educational content delivery.
+Category: Full Stack | Year: 2024
+Details: https://portfolio-towsif.vercel.app/project/3
+Code: https://github.com/tawsif-12/Eduhelp.git
+About This Project
+Developed EduHelp, a feature-rich e-learning platform built with the MERN stack (MongoDB, Express, React, Node.js). The platform provides a complete learning management system with user authentication, course catalog with category filtering, lecture management, student dashboard, teacher portal, and admin panel for content moderation. Features include JWT-based authentication, protected routes, community discussion forums, success stories section, course enrollment system, and progress tracking. The application demonstrates full-stack development skills with RESTful API design, database modeling, state management, and responsive UI design using React and modern CSS.
+Tech Stack: React, Node.js, Express, MongoDB, JWT Authentication, REST API, Tailwind CSS
+Tags: React, Node.js, MongoDB, Express, Full Stack
+
+4. Travello [Featured]
+A beautiful cross-platform mobile travel application built with Flutter, featuring destination exploration, trip planning, and seamless booking experience with stunning UI/UX design.
+Category: Mobile Development | Year: 2024
+Details: https://portfolio-towsif.vercel.app/project/4
+Code: https://github.com/tawsif-12/travel.git
+About This Project
+Developed Travello, a feature-rich cross-platform mobile application using Flutter and Dart for iOS and Android platforms. The app provides travelers with an intuitive interface to discover destinations, plan their trips, and manage bookings on the go. Features include stunning destination galleries with smooth animations, search and filter functionality, interactive maps integration, user authentication, booking management system, and personalized travel recommendations. The application demonstrates advanced Flutter development skills including custom widgets, state management, responsive layouts for different screen sizes, beautiful Material Design and Cupertino widgets, smooth navigation transitions, and optimized performance. Implemented features like offline caching, push notifications, and seamless API integration for real-time data updates.
+Tech Stack: Flutter, Dart, Firebase, REST API, Material Design, State Management
+Tags: Flutter, Dart, Mobile Development, Cross-Platform
+
+5. ঘুষপোকা (CorruptionWatch) [Featured]
+A privacy-first corruption reporting platform with case tracking, interactive analytics dashboard, and PDF export. Showcased at Intra AUST Software Exhibition by team Broliers.
+Category: Full Stack | Year: 2025
+Details: https://portfolio-towsif.vercel.app/project/5
+Live Demo: https://lnkd.in/e8xYT--T
+About This Project
+Proud to showcase ঘুষপোকা (CorruptionWatch) with my team Broliers at the Intra AUST Software Exhibition. We built a comprehensive platform where anyone can safely submit corruption reports, track their cases with a unique ID, and analyze trends through an interactive dashboard. The platform prioritizes user privacy and transparency, allowing users to monitor their submitted cases and view corruption trends across different sectors. With GSAP animations for smooth interactions, Locomotive Scroll for enhanced scrolling experience, and Chart.js for data visualization, we focused on making the experience smooth, transparent, and user-friendly. Users can even export case records as PDFs for documentation purposes. The project received inspiring feedback from judges who appreciated the privacy-first approach, the reassurance of the tracking system, and the clean, responsive UI. They also encouraged us to think bigger by adding multi-language support, real-time chat, NGO partnerships, and even blockchain and AI to strengthen security and detect fake reports. Developed in collaboration with my amazing teammates Syed Mohammed Sazid Ullah and Irfan Zahir.
+Tech Stack: JavaScript, GSAP, Locomotive Scroll, Chart.js, HTML/CSS, PDF Export, Responsive Design
+Tags: GSAP, Chart.js, Locomotive Scroll, JavaScript, Web Development
+
+CERTIFICATIONS & ACHIEVEMENTS
+Professional credentials and accomplishments
+
+1. AI and Machine Learning Certificate
+Issued by: Professional Development | Completed: 2026
+https://portfolio-towsif.vercel.app/certificate/1
+About This Certificate
+Completed comprehensive training in Artificial Intelligence and Machine Learning, gaining hands-on experience with various AI technologies and methodologies.
+What I Learned
+- Understanding of AI and ML algorithms and concepts
+- Practical application of AI techniques
+- Machine learning model development
+- AI-driven problem solving
+Related Topics: Artificial Intelligence, Machine Learning, Deep Learning, Neural Networks, Python, AI Development
+
+2. Volunteer Certificate - SheSTEM x AUST Job Fair
+Issued by: SheSTEM & AUST Programming and Informatics Club | Completed: 2025
+https://portfolio-towsif.vercel.app/certificate/2
+About This Certificate
+Volunteered at the SGS BD stall, assisted with coordination and interacted with participants.
+What I Learned
+- Assisted with event coordination and participant engagement
+- Developed professional communication and networking skills
+- Gained experience in corporate event environments
+- Built rapport with industry professionals and career advisors
+Related Topics: Event Management, Communication Skills, Networking, Professional Development, Volunteer Work
+
+3. Certificate of Appreciation - Head of Football
+Issued by: AUST Sports Club | Completed: 2025
+https://portfolio-towsif.vercel.app/certificate/3
+About This Certificate
+Recognition for exceptional leadership and dedication as Head of Football at AUST Sports Club. This certificate reflects teamwork, dedication, and the vibrant sports culture built together at AUST.
+What I Learned
+- Led and managed football team operations and strategy
+- Built strong team culture and fostered community engagement
+- Developed leadership and organizational skills
+- Coordinated team activities and inter-departmental competitions
+Related Topics: Leadership, Team Management, Sports Administration, Community Building, Strategic Planning
+
+4. Pandas Course
+Issued by: Kaggle | Completed: 2025
+https://portfolio-towsif.vercel.app/certificate/4
+About This Certificate
+Successfully completed Pandas course on Kaggle! It's been super helpful in understanding how to work with data using Python. Currently diving deeper into machine learning, and this is a solid step in the journey.
+What I Learned
+- Data manipulation and transformation with Pandas
+- Working with DataFrames and Series
+- Data cleaning and preprocessing techniques
+- Exploratory data analysis using Python
+- Preparing data for machine learning applications
+Related Topics: Python, Pandas, Data Science, Data Analysis, Machine Learning, Data Manipulation
+
+5. Certificate of Achievement - Regional High School ICT Quiz Contest 2016
+Issued by: National High School Programming Contest - ICT Division | Completed: 2016
+https://portfolio-towsif.vercel.app/certificate/5
+About This Certificate
+I'm thrilled to share a milestone from my journey! Nine years ago, I was awarded the Certificate of Achievement as the winner of the Regional High School ICT Quiz Contest 2016, hosted by the National High School Programming Contest in Chittagong. This recognition from the ICT division marked the beginning of my deep passion for Computer Science and Engineering (CSE). Since then, my enthusiasm for technology and problem-solving has only grown stronger. Grateful for the foundation this experience laid and excited for what's ahead!
+What I Learned
+- Demonstrated strong ICT knowledge and problem-solving skills
+- Won regional-level academic competition
+- Foundation in computer science concepts
+- Early passion for technology and innovation
+Related Topics: ICT, Quiz Competition, Problem Solving, Computer Science, Academic Achievement, Technology
+
+Shared certificate detail text
+Certificate of Completion | Certificate Preview | About This Certificate | What I Learned
+Certificate Benefits
+- Industry recognition
+- Skill validation
+- Career advancement opportunities
+- Shareable on social platforms
+About [issuer]
+[Issuer] is a recognized institution providing quality education and professional certifications that help advance careers and validate expertise in various domains.
+View More Certifications
+Explore other certificates and achievements in my portfolio
+View All Certifications
+
+CONTACT
+Get In Touch
+Have a project in mind? Let's discuss how I can help bring your ideas to life
+Email: tawsifmannan1212@gmail.com
+GitHub: View my repositories | https://github.com/tawsif-12
+LinkedIn: Connect with me | https://linkedin.com/in/md-towsif-bin-mannan-976a651bb/
+Location: Dhaka, Bangladesh
+
+SHARED DETAIL PAGE LABELS
+Back | Project Screenshots | About This Project | Tech Stack | Tags | More Projects | View All Projects | View Source Code | View Live Demo
+
+FOOTER
+© 2026 Md Towsif Bin Mannan. All Rights Reserved. This website and all of its contents, including but not limited to text, images, graphics, code, designs, and other materials, are protected by copyright law and international treaties. Unauthorized reproduction, distribution, modification, or public display of any portion of this content, in whole or in part, without prior written permission from the copyright holder is strictly prohibited and may result in severe civil and criminal penalties. All trademarks, service marks, and trade names referenced on this site are the property of their respective owners.

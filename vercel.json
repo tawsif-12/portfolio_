@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/project/:id","destination":"/index.html"},{"source":"/certificate/:id","destination":"/index.html"}]}

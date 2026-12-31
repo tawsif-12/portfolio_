@@ -1,0 +1,11 @@
+A portfolio that proves the craft
+My own site, designed in motion and coded by hand: a Three.js pixel portrait, a pixel-glitch title and GSAP + Lenis at ~60 fps, shipped to WordPress as Elementor widgets.
+
+What I built:
+
+A Three.js pixel portrait in the hero
+GSAP and Lenis scroll motion throughout
+Built in Vite, shipped to WordPress as Elementor widgets
+
+Available for new projects: press Get in touch.
+
