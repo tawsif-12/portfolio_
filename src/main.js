@@ -38,6 +38,7 @@ const asset = name => /^(data:|https?:\/\/)/i.test(String(name || '')) ? name : 
 const escape = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const external = (href, label, cls = '') => `<a class="${cls}" href="${escape(href)}" target="_blank" rel="noopener noreferrer">${label}<span aria-hidden="true">↗</span></a>`;
 const marker = (number, label, extra='') => `<div class="section-label"><span><i></i> (${number}) ${label}</span>${extra ? `<span>${extra}</span>`:''}</div>`;
+const arrowIcon = '<svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const tags = items => items.map(t=>`<span class="tag">${escape(t)}</span>`).join('');
 const areaIcon = kind => {
   const shapes = {

@@ -374,6 +374,77 @@ footer > span { font-size: var(--text-caption); }
 @keyframes area-icon-drift { 0%,100% { transform:translateX(-50%) translateY(0) rotate(-5deg); } 50% { transform:translateX(-50%) translateY(-7px) rotate(6deg); } }
 @keyframes area-icon-pulse { 0%,100% { transform:translateX(-50%) scale(.94); } 50% { transform:translateX(-50%) scale(1.08); } }
 @keyframes area-arrow-pulse { 0%,100% { transform:translate(0,0); } 50% { transform:translate(3px,-3px); } }
+@media (min-width:761px) {
+  .areas-work-list .area-icon { color:#6a5acd; }
+  .areas-work-list .area-icon svg path:first-child { fill:rgba(106,90,205,.18); }
+  .areas-work-list .area-icon::before,
+  .areas-work-list .area-icon::after { border-color:#6a5acd; background:#6a5acd; box-shadow:0 0 12px #6a5acd; }
+  .areas-work-list .area-icon::after { background:transparent; }
+}
+@media (max-width:760px) {
+  .areas-work-list .area-icon { color:#b8ff1c; }
+  .areas-work-list .area-icon svg path:first-child { fill:rgba(184,255,28,.18); }
+  .areas-work-list .area-icon::before,
+  .areas-work-list .area-icon::after { border-color:#b8ff1c; background:#b8ff1c; box-shadow:0 0 12px #b8ff1c; }
+  .areas-work-list .area-icon::after { background:transparent; }
+}
+.round-arrow,
+.selected-work-arrow,
+.achievement-arrow,
+.achievement-card-info .achievement-arrow {
+  font-size:0!important;
+  background-color:#6a5acd;
+  color:#fff;
+  border-color:#6a5acd;
+}
+.round-arrow::before,
+.selected-work-arrow::before,
+.achievement-arrow::before,
+.areas-work-list article::after {
+  content:'';
+  display:block;
+  width:72%;
+  height:72%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 19 19 5M9 5h10v10' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.areas-work-list article::after { width:30px; height:30px; border-color:currentColor; background-color:transparent; }
+@media (max-width:760px) {
+  .round-arrow,
+  .selected-work-arrow,
+  .achievement-arrow,
+  .achievement-card-info .achievement-arrow { background-color:#16c96b; border-color:#16c96b; }
+}
+@media (max-width:760px) {
+  .dock {
+    width:calc(100vw - 42px);
+    max-width:480px;
+    bottom:calc(14px + env(safe-area-inset-bottom));
+    padding:5px;
+    gap:2px;
+    justify-content:space-between;
+  }
+  .dock a,
+  .dock a:first-child {
+    flex:1 1 0;
+    justify-content:center;
+    min-height:42px;
+    padding:10px 8px;
+    font-size:10px;
+  }
+}
+.round-arrow,
+.certificate-row .round-arrow,
+.project-info .round-arrow { width:48px; height:48px; min-width:48px; }
+.achievement-arrow { width:30px; height:30px; min-width:30px; }
+.achievement-card-info .achievement-arrow { width:50px; height:50px; min-width:50px; }
+.selected-work-arrow { width:25px; height:25px; }
+@media (max-width:760px) {
+  .project-info .round-arrow { width:40px; height:40px; min-width:40px; }
+  .certificate-row .round-arrow { width:32px; height:32px; min-width:32px; }
+  .achievement-arrow { width:40px; height:40px; min-width:40px; }
+  .achievement-card-info .achievement-arrow { width:40px; height:40px; min-width:40px; }
+  .selected-work-arrow { width:25px; height:25px; }
+}
 @media (prefers-reduced-motion:reduce) { .areas-work-list article,.areas-work-list article::before,.areas-work-list article::after,.areas-work-list .area-icon,.areas-work-list .area-icon::before,.areas-work-list .area-icon::after { animation:none!important; } }
 
 /* New Selected Work shelf: hanging cards inspired by card.mp4. */
@@ -516,6 +587,14 @@ footer > span { font-size: var(--text-caption); }
   #work .project-info { margin-top:18px; padding-bottom:0; gap:12px; }
   #work .project-info h3 { font-size:clamp(2rem,10vw,3rem); }
   #work .project-info .round-arrow { width:40px; height:40px; }
+}
+@media (max-width:760px) {
+  #work .section-inner { padding-bottom:140px; }
+  #work .project-list { display:flex; flex-direction:column; gap:28px; width:100%; }
+  #work .project-card,
+  #work .project-card:nth-child(n) { position:relative; top:auto; left:auto; right:auto; margin:0 auto; width:100%; max-width:620px; min-height:0; transform:none!important; }
+  #work .project-card:hover { transform:none!important; }
+  #work .project-link { height:auto; min-height:0; }
 }
 .contact-orbit{right:clamp(12px,1.5vw,20px);left:auto;width:240px;height:240px}
 .contact-orbit-link,.contact-orbit-toggle{border-radius:50%;color:#f3f4fa;border:1px solid rgba(198,207,238,.28);background:radial-gradient(circle at 30% 22%,rgba(130,130,136,.28),rgba(30,30,34,.42) 74%);box-shadow:0 14px 36px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.18)}
