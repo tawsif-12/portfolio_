@@ -41,8 +41,8 @@ export function initPageMotion(root) {
     });
     const photo=root.querySelector('.about-photo');
     if(photo){
-      gsap.fromTo(photo,{clipPath:'circle(0% at 50% 100%)'},{clipPath:'circle(150% at 50% 100%)',duration:1.4,ease:'power3.inOut',scrollTrigger:{trigger:photo,start:'top 86%',once:true}});
-      gsap.from(photo.querySelector('img'),{scale:1.12,y:30,duration:1.5,ease:'power3.out',scrollTrigger:{trigger:photo,start:'top 86%',once:true}});
+      gsap.fromTo(photo,{clipPath:'circle(0% at 50% 100%)'},{clipPath:'circle(150% at 50% 100%)',duration:.65,ease:'power2.out',scrollTrigger:{trigger:photo,start:'top 94%',once:true}});
+      gsap.from(photo.querySelector('img'),{scale:1.04,y:12,duration:.7,ease:'power2.out',scrollTrigger:{trigger:photo,start:'top 94%',once:true}});
     }
     const highlight=root.querySelector('.highlight');
     if(highlight)gsap.to(highlight,{'--highlight-progress':'100%',color:'#ffffff',duration:1,ease:'power2.inOut',scrollTrigger:{trigger:highlight,start:'top 78%',once:true}});
