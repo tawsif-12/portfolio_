@@ -50,7 +50,7 @@ const areaIcon = kind => {
   };
   return `<span class="area-icon" aria-hidden="true"><svg viewBox="0 0 24 24">${shapes[kind]}</svg></span>`;
 };
-const logo = `<span class="brand-icon" aria-hidden="true">t<span>↗</span></span><span>towsif<span class="brand-dot">.</span></span>`;
+const logo = `<span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 100 100" role="presentation"><path d="M18 18h33v57L29 95V39H18V18Zm39 0h25L57 43V18Z"/></svg></span><span>towsif<span class="brand-dot">.</span></span>`;
 const navItems = [['home','Home'],['about','About'],['skills','Skills'],['work','Work'],['experience','Experience'],['achievements','Achievements'],['contact','Contact']];
 const projectNames = ['Bangladesh Election','Mobile Sales Analytics','EduHelp','Travello','CorruptionWatch','FlameSeek','CampusOS','TransferX','Guidia'];
 const projectCaptions = ['Turning election data into a clearer picture.','From raw sales data to meaningful decisions.','Making learning a little more accessible.','A world of possibilities. In your pocket.','Building for a more transparent tomorrow.','Evidence-driven fire monitoring from satellite data.','A live campus portal with a tool-calling AI assistant.','A relational database for football transfers and contracts.','A calm digital companion for safer everyday technology.'];
@@ -113,7 +113,7 @@ function shell() {
         <a class="contact-orbit-link" href="${github}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="logo-github" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.4-5.5-6a4.7 4.7 0 0 1 1.2-3.2c-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C16.5 5.6 17.5 6 17.5 6c.6 1.6.2 2.9.1 3.2a4.7 4.7 0 0 1 1.2 3.2c0 4.6-2.8 5.7-5.5 6 .4.3.8 1 .8 2v2.7c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z" /></svg></a>
       </nav>
       <button class="contact-orbit-toggle" type="button" aria-label="Open contact options" aria-expanded="false" aria-controls="contact-orbit-links">
-        <span>Book a<br>Call</span><span class="contact-orbit-arrow" aria-hidden="true">↗</span>
+        <span class="contact-orbit-pencil" aria-hidden="true">↗</span><span class="contact-orbit-close" aria-hidden="true">×</span>
       </button>
     </div>
     <div class="toast" role="status" aria-live="polite"></div>
@@ -291,7 +291,7 @@ function renderHome() {
   <div class="section-inner">${marker('01','ABOUT ME','A CURIOUS MIND. A BUILDER AT HEART.')}
   <div class="about-grid"><div class="about-photo reveal"><img src="${asset('about-speaking.png')}" alt="Md Towsif Bin Mannan presenting at a learning event" loading="lazy" /><span class="photo-mark">t.</span><div class="photo-caption"><span>MD TOWSIF BIN MANNAN</span><span>DHAKA, BANGLADESH</span></div></div>
   <div class="about-copy"><h2 class="reveal">Hello, I’m Towsif.<br>Curiosity is my<br><span class="accent-text">starting point.</span></h2><p class="lead reveal">An AUST CSE undergraduate working at the intersection of AI, data, and useful software.</p><div class="about-columns reveal"><p>From building Power BI dashboards to developing modern web apps, I enjoy every step of the problem-solving process. I love working with data, discovering patterns, and making technology useful.</p><p>My goal is to become a skilled data and AI professional who builds intelligent systems with real impact. I’m constantly learning, improving my development skills, and exploring better questions.</p></div><div class="about-highlights reveal"><span class="eyebrow">BEYOND THE BUILD</span><div class="tags"><span class="tag">Hackathon Winner</span><span class="tag">Club Executive</span><span class="tag">Active Sportsperson</span><span class="tag">Team Lead</span></div></div><div class="button-row">${external(github,'Explore my GitHub','button light')}<a href="/assets/Md%20Towsif%20Bin%20Mannan%20CV.docx" class="text-link" download>Download résumé ↓</a></div></div></div>
-  <div class="stats reveal">${[['3.489','CGPA / 4.00','B.Sc. in Computer Science & Engineering'],['09','PROJECTS','Across AI, data, web & mobile'],['100+','PROBLEMS SOLVED','Competitive programming practice'],['2023','THE JOURNEY','Started my CSE journey at AUST']].map(([n,l,t])=>`<div><strong>${n}</strong><span class="stat-pixels" aria-hidden="true"></span><span class="eyebrow">${l}</span><p>${t}</p></div>`).join('')}</div></div>
+  <div class="stats reveal">${[['3.499','CGPA / 4.00','B.Sc. in Computer Science & Engineering'],['09','PROJECTS','Across AI, data, web & mobile'],['2023','THE JOURNEY','Started my CSE journey at AUST']].map(([n,l,t])=>`<div><strong>${n}</strong><span class="stat-pixels" aria-hidden="true"></span><span class="eyebrow">${l}</span><p>${t}</p></div>`).join('')}</div></div>
  </section>
  <section class="skills section-inner" id="skills">${marker('02','MY TOOLKIT','THOUGHTFUL SOLUTIONS, FROM DATA TO DESIGN.')}<div class="section-heading"><h2 class="reveal">Different tools.<br>One <span class="muted">curious mind.</span></h2><p>Exploring the intersection of intelligent systems, useful data, and beautifully built experiences.</p></div><div class="skill-list">${skills.map(([title,desc,items,num])=>`<details class="skill-row" ${num==='01'?'open':''}><summary><span class="row-number">${num}</span><h3>${title}</h3><p>${desc}</p><span class="expand-icon">+</span></summary><div class="skill-detail"><div class="tags">${tags(items)}</div></div></details>`).join('')}</div></section>
  <section class="work dark rounded-section" id="work"><div class="section-inner">${marker('03','SELECTED WORK','IDEAS, BUILT INTO REALITY.')}<div class="section-heading"><h2 class="reveal">Selected<br><span class="accent-text thin">works</span><sup>${String(content.projects.length).padStart(2,'0')}</sup></h2><p>Data stories, thoughtful platforms, and experiences for the everyday. A selection of things I’ve built and learned from.</p></div><div class="filters" role="group" aria-label="Filter projects">${['All','AI & Data Science','Full Stack','Mobile Development'].map(f=>`<button class="filter ${f==='All'?'active':''}" data-filter="${f}" aria-pressed="${f==='All'}">${f}</button>`).join('')}</div><div id="project-list" class="project-list">${content.projects.map(projectCard).join('')}</div><p class="work-note">EVERY PROJECT, A NEW QUESTION. EVERY BUILD, A STEP FORWARD.</p></div></section>
@@ -388,7 +388,7 @@ function initSplash(){
   .to(rule,{scaleX:1,duration:.75})
   .to(content,{autoAlpha:1,clipPath:'circle(150% at 50% 50%)',duration:.9,ease:'power3.out'},'+=.08')
   .to(content,{autoAlpha:0,duration:.85,ease:'power2.in'},'+=.3')
-  .to(splash,{clipPath:'circle(0% at 50% 50%)',duration:.85,ease:'power4.inOut'},'<');
+  .to(splash,{'--splash-hole':'150%',duration:.85,ease:'power4.inOut'},'<');
 }
 
 function initAnimations(){
