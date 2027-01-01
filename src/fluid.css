@@ -445,6 +445,42 @@ footer > span { font-size: var(--text-caption); }
   .achievement-card-info .achievement-arrow { width:40px; height:40px; min-width:40px; }
   .selected-work-arrow { width:25px; height:25px; }
 }
+@media (max-width:760px) {
+  .contact-orbit {
+    right:20px;
+    left:auto;
+    bottom:calc(90px + env(safe-area-inset-bottom));
+    width:60px;
+    height:328px;
+    z-index:140;
+    animation:contact-orbit-float 4s ease-in-out infinite;
+  }
+  .contact-orbit-link,
+  .contact-orbit-link:nth-child(1),
+  .contact-orbit-link:nth-child(2),
+  .contact-orbit-link:nth-child(3),
+  .contact-orbit-link:nth-child(4) {
+    left:0!important;
+    width:56px;
+    height:56px;
+    min-width:56px;
+  }
+  .contact-orbit-link:nth-child(1) { top:0; }
+  .contact-orbit-link:nth-child(2) { top:68px; }
+  .contact-orbit-link:nth-child(3) { top:136px; }
+  .contact-orbit-link:nth-child(4) { top:204px; }
+  .contact-orbit-toggle {
+    top:272px;
+    left:0;
+    width:56px;
+    height:56px;
+    min-width:56px;
+    min-height:56px;
+    z-index:3;
+  }
+  .contact-orbit-toggle .contact-orbit-pencil::before { font-size:29px; }
+  .contact-orbit-toggle .contact-orbit-close { font-size:31px; }
+}
 @media (prefers-reduced-motion:reduce) { .areas-work-list article,.areas-work-list article::before,.areas-work-list article::after,.areas-work-list .area-icon,.areas-work-list .area-icon::before,.areas-work-list .area-icon::after { animation:none!important; } }
 
 /* New Selected Work shelf: hanging cards inspired by card.mp4. */
@@ -590,9 +626,9 @@ footer > span { font-size: var(--text-caption); }
 }
 @media (max-width:760px) {
   #work .section-inner { padding-bottom:140px; }
-  #work .project-list { display:flex; flex-direction:column; gap:28px; width:100%; }
+  #work .project-list { display:flex; flex-direction:column; gap:0; width:100%; }
   #work .project-card,
-  #work .project-card:nth-child(n) { position:relative; top:auto; left:auto; right:auto; margin:0 auto; width:100%; max-width:620px; min-height:0; transform:none!important; }
+  #work .project-card:nth-child(n) { position:relative!important; top:auto!important; left:auto!important; right:auto!important; display:block; height:auto!important; min-height:0!important; margin:0 auto 28px!important; width:100%; max-width:620px; transform:none!important; }
   #work .project-card:hover { transform:none!important; }
   #work .project-link { height:auto; min-height:0; }
 }
